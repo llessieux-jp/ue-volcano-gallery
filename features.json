@@ -1,0 +1,302 @@
+{
+ "sections": [
+  {
+   "id": "eruptions",
+   "title": "Eruptions"
+  },
+  {
+   "id": "lava",
+   "title": "Lava"
+  },
+  {
+   "id": "hazards",
+   "title": "Hazards and science views"
+  },
+  {
+   "id": "world",
+   "title": "The living world"
+  }
+ ],
+ "features": [
+  {
+   "id": "plinian",
+   "section": "eruptions",
+   "title": "Plinian eruption column",
+   "text": "A column of lit, billowing ash puffs that climbs at about 1 km/s, overshoots, spreads into an umbrella and bends with the wind by height. It shades itself and casts its shadow on the ground.",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "vulcanian",
+   "section": "eruptions",
+   "title": "Vulcanian blasts and flying blocks",
+   "text": "Short cannon-like explosions throw glowing blocks on real 3D paths. They tumble, land, roll and cool, scorching the ground and setting trees alight up to about 3 km out.",
+   "added": "2026-12-04"
+  },
+  {
+   "id": "strombolian",
+   "section": "eruptions",
+   "title": "Strombolian fireworks at night",
+   "text": "Bursts of glowing bombs drawn as streaks that cool from orange to dark red, here at Parícutin, the cinder cone born in a Mexican cornfield in 1943.",
+   "added": "2026-12-04"
+  },
+  {
+   "id": "pdc",
+   "section": "eruptions",
+   "title": "Pyroclastic flows",
+   "text": "Avalanches of hot ash and gas spill over the crater rim and race down the real terrain as ground-hugging clouds, leaving deposits and scorch. A Peléan dome's collapse sizes the flow by the volume that fell.",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "lateral",
+   "section": "eruptions",
+   "title": "Lateral blast and flank collapse",
+   "text": "A bulging flank gives way as a debris avalanche and a sideways blast that flattens forest for kilometres, as at Mount St Helens on 18 May 1980.",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "caldera",
+   "section": "eruptions",
+   "title": "Caldera collapse",
+   "text": "The summit drops into the emptied magma chamber, 1.2 km wide and 250 m deep, while ash pours up from the ring faults.",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "lightning",
+   "section": "eruptions",
+   "title": "Volcanic lightning",
+   "text": "Charge built up in the ash discharges as bolts between the puffs inside the plume, with a local flash, drawn over the ash so the channel shows.",
+   "added": "2026-12-04"
+  },
+  {
+   "id": "submarine",
+   "section": "eruptions",
+   "title": "Submarine eruption",
+   "text": "Kick 'em Jenny, 185 m down: stained water drifting off the vent and a pumice raft; as the cone grows, the sea boils, then black Surtseyan jets break the surface.",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "mud",
+   "section": "eruptions",
+   "title": "Mud volcano",
+   "text": "Mud breccia flows, bubbling gryphons and burning methane that can set houses alight. The Daşmərdan preset replays the eruption of 30 January 2026 in Azerbaijan.",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "super",
+   "section": "eruptions",
+   "title": "Supervolcano",
+   "text": "Yellowstone on a 100 km grid with a 600 km far ring, an oval caldera and an eruption column on a regional scale.",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "pahoehoe",
+   "section": "lava",
+   "title": "Pāhoehoe and budding toes",
+   "text": "Smooth, ropy basalt whose fronts bud toes that swell, glow through cracks and are swallowed by the flow behind them.",
+   "added": "2026-12-11"
+  },
+  {
+   "id": "aa",
+   "section": "lava",
+   "title": "ʻAʻā",
+   "text": "Rubbly clinker over a molten core; its moving front shows a band of red glow and sheds clinker down its face.",
+   "added": "2026-12-11"
+  },
+  {
+   "id": "block",
+   "section": "lava",
+   "title": "Block lava",
+   "text": "Thick andesite carrying smooth-faced blocks: Sakurajima's lobe, grown six hours ahead, 37 m thick and 250 m long.",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "dome",
+   "section": "lava",
+   "title": "Lava domes and rockfalls",
+   "text": "Stiff lava piles over its vent at about 33°, sheds hot blocks that roll and bounce down the flank, pushes up spines and collapses a sector at a time.",
+   "added": "2026-12-11"
+  },
+  {
+   "id": "coulee",
+   "section": "lava",
+   "title": "Coulée",
+   "text": "A dome on a slope spreads downhill as a thick tongue of dacite, here at Usu.",
+   "added": "2026-12-11"
+  },
+  {
+   "id": "lavalake",
+   "section": "lava",
+   "title": "Lava lake",
+   "text": "A wave-simulated lake surface under a slab crust that cracks and founders, in a pit with a rock rim, at Erta Ale.",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "fountain",
+   "section": "lava",
+   "title": "Lava fountain",
+   "text": "Kīlauea's fountain: fine clots cooling in the air, a black cinder curtain, a smoke column and glowing channels across the crater floor.",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "oceanentry",
+   "section": "lava",
+   "title": "Lava meeting the sea",
+   "text": "A laze plume boils off every ocean entry, littoral explosions throw spatter from the waterline and a growing delta collapses with a small tsunami.",
+   "added": "2026-12-11"
+  },
+  {
+   "id": "lavafall",
+   "section": "lava",
+   "title": "Lava fall off a sea cliff",
+   "text": "The 2017 Kamokuna 'firehose': a stream pouring 24 m off a sea cliff into dense steam and blasts, on a level of Kīlauea's south coast.",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "tubes",
+   "section": "lava",
+   "title": "Lava tubes and skylights",
+   "text": "A steady pāhoehoe channel roofs itself over and keeps its heat; at night only the skylights glow, and lines of fume mark the hidden route.",
+   "added": "2026-12-11"
+  },
+  {
+   "id": "pillows",
+   "section": "lava",
+   "title": "Pillow lava",
+   "text": "Rounded pillows budding on the sea floor at Kick 'em Jenny, seen through the green-blue murk under the sea.",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "nephelinite",
+   "section": "lava",
+   "title": "Nephelinite, the runniest lava",
+   "text": "Nyiragongo's low-silica lava, the fastest flows known, under 10 Pa s.",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "carbonatite",
+   "section": "lava",
+   "title": "Carbonatite",
+   "text": "Ol Doinyo Lengai's black lava at only about 540 °C, too cool to glow by day, turning white within days.",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "sulfur",
+   "section": "lava",
+   "title": "Sulfur fumarole field",
+   "text": "Lastarria's fumarole field, modelled on films of it: botryoidal sulfur mounds round black throats, knobbly chimneys, crystal rubble, rows of vents puffing low white steam into a drifting haze.",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "sulfurpit",
+   "section": "lava",
+   "title": "Sulfur pit",
+   "text": "A hollow dug into the ground at Lastarria, heaped with big pale sulfur crystals and steaming: a 4 cm ground patch laid over a cut in the 8 m landscape.",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "bluefire",
+   "section": "lava",
+   "title": "Blue fire",
+   "text": "Kawah Ijen's solfatara at night: molten sulfur runs burning down a crag and its gully and spreads into a sheet of blue flame, red where it drips from the miners' pipes. By day the same slope is yellow and orange above the turquoise acid lake.",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "obsidian",
+   "section": "lava",
+   "title": "Phonolite and obsidian",
+   "text": "Teide's thick, glassy flows of phonolite.",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "ashfall",
+   "section": "hazards",
+   "title": "Ash fall",
+   "text": "Tephra2-style ash fall in six grain sizes, carried by a wind that strengthens with height, greying the ground and the far ring downwind.",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "tsunami",
+   "section": "hazards",
+   "title": "Tsunami",
+   "text": "Flows, collapses or delta slides entering the sea start a ring at long-wave speed that runs up and floods the coast.",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "hazmap",
+   "section": "hazards",
+   "title": "Hazard map",
+   "text": "Lava, pyroclastic-flow, lahar and ashfall zones with isopachs and gas, and which villages lie in the path of what.",
+   "added": "2026-12-04"
+  },
+  {
+   "id": "cutaway",
+   "section": "hazards",
+   "title": "Cutaway view",
+   "text": "A section through the vent: lava and ash layers, older rock, the conduit glowing with the eruption and the magma chamber about 4 km down.",
+   "added": "2026-12-04"
+  },
+  {
+   "id": "town",
+   "section": "world",
+   "title": "Towns, people and evacuation",
+   "text": "Houses and roads from OpenStreetMap in regional styles, people per house with a road route to the nearest exit, and cars leaving when the evacuation is ordered.",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "forest",
+   "section": "world",
+   "title": "Forests that sway, burn and regrow",
+   "text": "Hundreds of thousands of trees, swaying in the wind out to 1 km. Lava sets them alight, blasts knock them down, ash kills them, and they regrow over the years after.",
+   "added": "2026-12-16"
+  },
+  {
+   "id": "platforms",
+   "section": "world",
+   "title": "Observer platforms",
+   "text": "Rim decks and towers placed where they see the summit, with volcanologists and visitors, to watch an eruption from the ground.",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "weather",
+   "section": "world",
+   "title": "Weather, sky and night",
+   "text": "Eight weathers with volumetric clouds, rain and snow, the real sun and moon for the volcano's place and date, and a night lit by lava.",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "lakes",
+   "section": "world",
+   "title": "Crater lakes",
+   "text": "Lakes on 18 levels, and warm crater lakes that steam, such as Ruapehu's.",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "ijencrater",
+   "section": "world",
+   "title": "Kawah Ijen's crater up close",
+   "text": "The crater rebuilt at 1.25 m from a drone film: a pale funnel fluted by thousands of rills, jagged crags at the water, the red western ridge and the milky turquoise lake, in colours measured from the film.",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "ijenrim",
+   "section": "world",
+   "title": "Visitors on Ijen's rim",
+   "text": "The path along Kawah Ijen's rim with its concrete fence of tree-trunk posts and rosettes, the trolleys that carry people up, and visitors looking down at the lake. They leave at the first sign of unrest.",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "ijenraft",
+   "section": "world",
+   "title": "The sulfur miners' landing",
+   "text": "At the water below the blue fire: a raft of logs on six oil drums riding the lake's small waves, a boardwalk of worn red planks, and baskets of sulfur in pairs.",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "sthelens",
+   "section": "world",
+   "title": "St Helens before 1980",
+   "text": "A second St Helens level with the pre-1980 cone put back, for the historic lateral-blast preset.",
+   "added": "2026-12-11"
+  }
+ ]
+}
