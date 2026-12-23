@@ -93,6 +93,27 @@
    "added": "2026-12-05"
   },
   {
+   "id": "mudfield",
+   "section": "eruptions",
+   "title": "Mud volcano close up",
+   "text": "The summit of Daşmərdan as a field of mud cones and pools, modelled after Gobustan in Azerbaijan: lumpy rims, plates of drying mud torn by cracks, and fresh grey mud spilling over the edge.",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "mudpool",
+   "section": "eruptions",
+   "title": "Bubbling mud",
+   "text": "Gas rises through 29 mouths and pools. Each bubble swells for a third of a second, collapses and leaves a ring that spreads across the mud, faster as an eruption approaches.",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "mudcones",
+   "section": "eruptions",
+   "title": "Mud cones at dusk",
+   "text": "Smooth cones up to 3 m tall with streaks of fresh and dried mud running down from their mouths, over pale cracked ground.",
+   "added": "2026-12-23"
+  },
+  {
    "id": "super",
    "section": "eruptions",
    "title": "Supervolcano",
