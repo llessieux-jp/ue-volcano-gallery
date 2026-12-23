@@ -271,6 +271,17 @@
    "added": "2026-12-15"
   },
   {
+   "id": "ijenflight",
+   "section": "world",
+   "title": "Drone flight over Kawah Ijen",
+   "text": "Along the rim path past the visitors, over the fence and down the pale crater wall, low across the turquoise lake past the miners' raft, then up over the far rim. Recorded in the game.",
+   "added": "2026-12-23",
+   "video": {
+    "file": "ijen_flight.mp4",
+    "length": "0:47"
+   }
+  },
+  {
    "id": "ijencrater",
    "section": "world",
    "title": "Kawah Ijen's crater up close",

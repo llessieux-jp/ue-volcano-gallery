@@ -9,7 +9,7 @@
 <meta property="og:description" content="Screenshots from an Unreal Engine volcano simulator: eruptions, lava, hazards, and every volcano level.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://llessieux-jp.github.io/ue-volcano-gallery/">
-<meta property="og:image" content="https://llessieux-jp.github.io/ue-volcano-gallery/img/f_ijencrater.jpg">
+<meta property="og:image" content="https://llessieux-jp.github.io/ue-volcano-gallery/img/f_ijenflight.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -66,6 +66,11 @@ html{scroll-padding-top:20px}
 .card p{color:var(--mute);font-size:15px}
 .meta{font-size:13px;color:var(--mute)}
 .meta .new{color:var(--lava);font-weight:600}
+.card{position:relative}
+.pic .play{position:absolute;left:12px;top:12px;display:flex;align-items:center;gap:8px;padding:6px 12px 6px 10px;border-radius:99px;background:rgba(18,16,17,.82);color:var(--ink);font:600 13px/1 Inter,system-ui,sans-serif}
+.pic .play::before{content:"";border-left:10px solid var(--lava);border-block:6px solid transparent}
+#lb video{width:100%;max-height:86vh;border-radius:8px;display:block;background:#000}
+#lb [hidden]{display:none}
 .missing{display:grid;place-items:center;height:100%;color:var(--mute);font-size:14px;padding:12px;text-align:center}
 .sec{border-bottom:1px solid var(--line)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;margin-top:18px}
@@ -115,7 +120,7 @@ footer{color:var(--mute);font-size:14px}
   <p id="updated"></p>
   <p style="margin-top:6px">Pictures are game renders at 1600×900 from the project's test runner, taken by the scripted captures in <code>gallery/build_gallery.py</code>.</p>
 </div></footer>
-<dialog id="lb"><img id="lbImg" alt=""><div class="cap"><span id="lbCap"></span><button id="lbClose" type="button">Close</button></div></dialog>
+<dialog id="lb"><img id="lbImg" alt=""><video id="lbVid" controls playsinline muted loop preload="none" hidden></video><div class="cap"><span id="lbCap"></span><button id="lbClose" type="button">Close</button></div></dialog>
 
 <script>
 {
@@ -123,11 +128,11 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const $=id=>document.getElementById(id);
 const nice=s=>{s=String(s||'').replace(/_/g,' ');return s.charAt(0).toUpperCase()+s.slice(1)};
 const fmtDate=d=>{const [y,m,day]=d.split('-').map(Number);return new Date(y,m-1,day).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})};
-const IMGV='20261223b';      // changed with every picture update, so browsers fetch the new pictures instead of cached ones
-const pic=(shot,alt)=>`<button class="pic" type="button" data-shot="${esc(shot)}" data-cap="${esc(alt)}" aria-label="Open picture: ${esc(alt)}"><img src="img/${esc(shot)}.jpg?v=${IMGV}" alt="${esc(alt)}" loading="lazy" onerror="this.parentNode.innerHTML='<span class=missing>Picture still to be taken</span>'"></button>`;
+const IMGV='20261223c';      // changed with every picture update, so browsers fetch the new pictures instead of cached ones
+const pic=(shot,alt,video)=>`<button class="pic" type="button" data-shot="${esc(shot)}"${video?` data-video="${esc(video.file)}"`:''} data-cap="${esc(alt)}" aria-label="${video?'Play video':'Open picture'}: ${esc(alt)}"><img src="img/${esc(shot)}.jpg?v=${IMGV}" alt="${esc(alt)}" loading="lazy" onerror="this.parentNode.innerHTML='<span class=missing>Picture still to be taken</span>'">${video?`<span class="play">Video · ${esc(video.length)}</span>`:''}</button>`;
 let F={features:[],sections:[]},V=[];
 
-function fcard(f,isNew){return `<article class="card">${pic('f_'+f.id,f.title)}<div class="body"><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p><span class="meta">${isNew?'<span class="new">New · </span>':''}Added ${esc(fmtDate(f.added))}${f.commit&&/^[0-9a-f]{7}$/.test(f.commit)?' · '+esc(f.commit):''}</span></div></article>`}
+function fcard(f,isNew){return `<article class="card">${pic('f_'+f.id,f.title,f.video)}<div class="body"><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p><span class="meta">${isNew?'<span class="new">New · </span>':''}Added ${esc(fmtDate(f.added))}${f.commit&&/^[0-9a-f]{7}$/.test(f.commit)?' · '+esc(f.commit):''}</span></div></article>`}
 
 function drawFeatures(){
   const fs=F.features,secs=F.sections;
@@ -151,7 +156,15 @@ function stats(){
   const lavaTypes=F.features.filter(f=>f.section==='lava').length;
   $('stats').innerHTML=[[F.features.length,'features'],[V.length,'volcano levels'],[new Set(V.map(v=>v.country)).size,'countries'],[lavaTypes,'kinds of lava']].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('');
 }
-document.addEventListener('click',e=>{const b=e.target.closest('button.pic');if(!b)return;$('lbImg').src='img/'+b.dataset.shot+'.jpg?v='+IMGV;$('lbImg').alt=b.dataset.cap;$('lbCap').textContent=b.dataset.cap;$('lb').showModal()});
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button.pic');if(!b)return;
+  const still='img/'+b.dataset.shot+'.jpg?v='+IMGV,v=b.dataset.video;
+  $('lbImg').hidden=!!v;$('lbVid').hidden=!v;
+  if(v){$('lbVid').poster=still;$('lbVid').src='video/'+v+'?v='+IMGV;$('lbVid').play().catch(()=>{})}
+  else{$('lbImg').src=still;$('lbImg').alt=b.dataset.cap}
+  $('lbCap').textContent=b.dataset.cap;$('lb').showModal();
+});
+$('lb').addEventListener('close',()=>{const v=$('lbVid');v.pause();v.removeAttribute('src');v.load()});
 $('lbClose').addEventListener('click',()=>$('lb').close());
 $('lb').addEventListener('click',e=>{if(e.target.id==='lb')$('lb').close()});
 for(const id of ['q','fType','fLava','fSort'])$(id).addEventListener('input',drawVolcanoes);
