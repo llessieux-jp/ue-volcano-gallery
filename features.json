@@ -93,6 +93,13 @@
    "added": "2026-12-05"
   },
   {
+   "id": "mudfireball",
+   "section": "eruptions",
+   "title": "Fireball over a mud volcano",
+   "text": "Gas bursts out with a cloud of pale dust, catches fire after a few seconds and climbs as a mushroom of flame. It tears away and burns out in black smoke, leaving a pillar of fire over 300 m tall. After the eruption of Daşmərdan on 30 January 2026.",
+   "added": "2026-12-23"
+  },
+  {
    "id": "mudfield",
    "section": "eruptions",
    "title": "Mud volcano close up",
