@@ -33,6 +33,17 @@
    "added": "2026-12-04"
   },
   {
+   "id": "lakeeruption",
+   "section": "eruptions",
+   "title": "Eruption through a crater lake",
+   "text": "Kawah Ijen's lake wakes up: the water churns and turns from turquoise to grey, then steam blasts throw up mud and rock. When magma meets the water, black jets of ash arc out of the steam while the lake drains, and only the dry vent sends up a dark ash column.",
+   "added": "2026-12-23",
+   "video": {
+    "file": "lake_eruption.mp4",
+    "length": "0:56"
+   }
+  },
+  {
    "id": "strombolian",
    "section": "eruptions",
    "title": "Strombolian fireworks at night",
