@@ -96,8 +96,22 @@
    "id": "super",
    "section": "eruptions",
    "title": "Supervolcano",
-   "text": "Yellowstone on a 100 km grid with a 600 km far ring, an oval caldera and an eruption column on a regional scale.",
+   "text": "Yellowstone's column climbs 40 km and spreads into a mushroom cloud; then the whole ring opens, the column collapses, and one cloud rises from a foot 60 km across. Shaped after published plume simulations.",
    "added": "2026-12-05"
+  },
+  {
+   "id": "supersat",
+   "section": "eruptions",
+   "title": "A supereruption from space",
+   "text": "The cloud crosses the United States in a day or so of eruption time. Forty cities show the ash that has fallen on them, and the season's high-altitude winds decide who gets more.",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "supercaldera",
+   "section": "eruptions",
+   "title": "Yellowstone's new caldera",
+   "text": "After the eruption: the roof of the magma chamber has sunk about a kilometre inside a ring of cliffs, and ash fills the floor and the valleys around it.",
+   "added": "2026-12-23"
   },
   {
    "id": "pahoehoe",
