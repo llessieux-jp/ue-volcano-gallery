@@ -110,8 +110,19 @@
    "id": "mudpool",
    "section": "eruptions",
    "title": "Bubbling mud",
-   "text": "Gas rises through 29 mouths and pools. Each bubble swells for a third of a second, collapses and leaves a ring that spreads across the mud, faster as an eruption approaches.",
+   "text": "Gas rises through 29 mouths and pools. Bubbles swell, sometimes two at once, burst and leave a ring that spreads across the mud, faster as an eruption approaches.",
    "added": "2026-12-23"
+  },
+  {
+   "id": "mudbursts",
+   "section": "eruptions",
+   "title": "Mud bubbles and jets",
+   "text": "In thick mud a bubble's skin opens in holes and tears into shreds. Other times the mud shoots straight up as a string that snaps into drops, or splashes out in lumpy arms. The film has sound: every burst is heard. The end is slowed down three times.",
+   "added": "2026-12-25",
+   "video": {
+    "file": "mud_bursts.mp4",
+    "length": "1:00"
+   }
   },
   {
    "id": "mudcones",
