@@ -156,15 +156,19 @@
    "id": "pahoehoe",
    "section": "lava",
    "title": "Pāhoehoe and budding toes",
-   "text": "Smooth, ropy basalt whose fronts bud toes that swell, glow through cracks and are swallowed by the flow behind them.",
+   "text": "Smooth, ropy basalt: lobes pile up on each other in real 3D, wrinkle into ropes and skin over silver-grey, while fresh ones break out red between them and the grass burns along the edge.",
    "added": "2026-12-11"
   },
   {
    "id": "aa",
    "section": "lava",
    "title": "ʻAʻā",
-   "text": "Rubbly clinker over a molten core; its moving front shows a band of red glow and sheds clinker down its face.",
-   "added": "2026-12-11"
+   "text": "Loose, spiny clinker riding on a molten core. The front tears open in bright orange patches, rolls over its own rubble and pushes through a meadow, setting the trees alight.",
+   "added": "2026-12-11",
+   "video": {
+    "file": "aa_front.mp4",
+    "length": "0:20"
+   }
   },
   {
    "id": "block",

@@ -128,7 +128,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const $=id=>document.getElementById(id);
 const nice=s=>{s=String(s||'').replace(/_/g,' ');return s.charAt(0).toUpperCase()+s.slice(1)};
 const fmtDate=d=>{const [y,m,day]=d.split('-').map(Number);return new Date(y,m-1,day).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})};
-const IMGV='20261225a';      // changed with every picture update, so browsers fetch the new pictures instead of cached ones
+const IMGV='20261226a';      // changed with every picture update, so browsers fetch the new pictures instead of cached ones
 const pic=(shot,alt,video)=>`<button class="pic" type="button" data-shot="${esc(shot)}"${video?` data-video="${esc(video.file)}"`:''} data-cap="${esc(alt)}" aria-label="${video?'Play video':'Open picture'}: ${esc(alt)}"><img src="img/${esc(shot)}.jpg?v=${IMGV}" alt="${esc(alt)}" loading="lazy" onerror="this.parentNode.innerHTML='<span class=missing>Picture still to be taken</span>'">${video?`<span class="play">Video · ${esc(video.length)}</span>`:''}</button>`;
 let F={features:[],sections:[]},V=[];
 
