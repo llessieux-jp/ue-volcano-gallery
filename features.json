@@ -217,15 +217,23 @@
    "id": "oceanentry",
    "section": "lava",
    "title": "Lava meeting the sea",
-   "text": "A laze plume boils off every ocean entry, littoral explosions throw spatter from the waterline and a growing delta collapses with a small tsunami.",
-   "added": "2026-12-11"
+   "text": "A low wall of white steam boils along the shore wherever lava reaches the water and trails off downwind, the sea stirred up green around it. Blasts throw up tephra, and the new land growing out into the sea breaks off now and then with a small tsunami. The film shows it by day, at dusk and at night.",
+   "added": "2026-12-11",
+   "video": {
+    "file": "sea_entry.mp4",
+    "length": "0:31"
+   }
   },
   {
    "id": "lavafall",
    "section": "lava",
    "title": "Lava fall off a sea cliff",
-   "text": "The 2017 Kamokuna 'firehose': a stream pouring 24 m off a sea cliff into dense steam and blasts, on a level of Kīlauea's south coast.",
-   "added": "2026-12-12"
+   "text": "The 2017 Kamokuna 'firehose' on Kīlauea's south coast: lava arches 24 m off a cliff of piled black flows into the sea. Dense steam climbs beside it, and every second or two a blast throws up pale spiky fingers and a black billow of tephra. The film shows it by day, close up, at sunset and at night, when the steam glows from inside.",
+   "added": "2026-12-12",
+   "video": {
+    "file": "lava_fall.mp4",
+    "length": "0:36"
+   }
   },
   {
    "id": "tubes",
