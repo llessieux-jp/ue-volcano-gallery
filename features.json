@@ -206,8 +206,12 @@
    "id": "fountain",
    "section": "lava",
    "title": "Lava fountain",
-   "text": "Kīlauea's fountain: fine clots cooling in the air, a black cinder curtain, a smoke column and glowing channels across the crater floor.",
-   "added": "2026-12-09"
+   "text": "Kīlauea's fountain, after Episode 28 of July 2025: several jets out of one throat that wander, open into a V and close again, a red curtain that cools to black cinder downwind, dark smoke and brown dust rising where it lands, and lava running together at its foot. Some 800,000 clots, each with its own flight. The film shows it start, then by low sun, close up and at night.",
+   "added": "2026-12-09",
+   "video": {
+    "file": "lava_fountain.mp4",
+    "length": "0:56"
+   }
   },
   {
    "id": "oceanentry",
