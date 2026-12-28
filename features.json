@@ -271,14 +271,18 @@
    "id": "sulfur",
    "section": "lava",
    "title": "Sulfur fumarole field",
-   "text": "Lastarria's fumarole field, modelled on films of it: botryoidal sulfur mounds round black throats, knobbly chimneys, crystal rubble, rows of vents puffing low white steam into a drifting haze.",
-   "added": "2026-12-18"
+   "text": "Lastarria's fumarole field on the volcano's north-west flank, sculpted after films of it: 220 m of hillside draped in lumpy sulfur, lemon and golden, orange and red-brown round ragged holes of bare grey rock, with ledges of old crust between the rows of vents. White steam leans with the wind and runs together into a haze. The film flies up the slope, then stops at a vent and at the pit.",
+   "added": "2026-12-18",
+   "video": {
+    "file": "sulfur_field.mp4",
+    "length": "0:42"
+   }
   },
   {
    "id": "sulfurpit",
    "section": "lava",
    "title": "Sulfur pit",
-   "text": "A hollow dug into the ground at Lastarria, heaped with big pale sulfur crystals and steaming: a 4 cm ground patch laid over a cut in the 8 m landscape.",
+   "text": "A steaming hollow in the fumarole field at Lastarria, its rim swollen with sulfur, heaped with big pale crystal blocks.",
    "added": "2026-12-18"
   },
   {
