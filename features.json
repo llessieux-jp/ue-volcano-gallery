@@ -199,8 +199,12 @@
    "id": "lavalake",
    "section": "lava",
    "title": "Lava lake",
-   "text": "A wave-simulated lake surface under a slab crust that cracks and founders, in a pit with a rock rim, at Erta Ale.",
-   "added": "2026-12-06"
+   "text": "Erta Ale's lake, some 12 m down in its pit: plates of silvery, fibrous skin drift apart along thin zigzag cracks, bubbles dome the skin and tear it into black shreds, and lava boils for minutes at the foot of an undercut wall. When the volcano erupts, the lake rises to the brim. The film shows it by day, at dusk and at night.",
+   "added": "2026-12-06",
+   "video": {
+    "file": "lava_lake.mp4",
+    "length": "0:40"
+   }
   },
   {
    "id": "fountain",
