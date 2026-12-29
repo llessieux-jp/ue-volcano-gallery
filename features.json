@@ -268,6 +268,17 @@
    "added": "2026-12-09"
   },
   {
+   "id": "lengaitoday",
+   "section": "lava",
+   "title": "Ol Doinyo Lengai today",
+   "text": "The volcano as it is now: the eruption of 2007–08 blew out the old north crater and left a pit about 100 m deep in a cone of dark ash. Hikers walk its crest, a small group of hornitos splashes black lava on the grey floor, and below the cone the old ash has weathered to white, deeply grooved rock.",
+   "added": "2026-12-29",
+   "video": {
+    "file": "lengai_today.mp4",
+    "length": "0:50"
+   }
+  },
+  {
    "id": "hornitos",
    "section": "lava",
    "title": "Hornitos",
@@ -323,6 +334,13 @@
    "title": "Tsunami",
    "text": "Flows, collapses or delta slides entering the sea start a ring at long-wave speed that runs up and floods the coast.",
    "added": "2026-12-01"
+  },
+  {
+   "id": "satview",
+   "section": "hazards",
+   "title": "Any volcano from space",
+   "text": "Every volcano now has a satellite view, 1,600 km across, with the ten biggest cities round it. Zoom with the mouse wheel, from half of Japan down to the crater. Clouds and ash keep their real size: here, about an hour into a large eruption of Mount Fuji, each city shows how deep the ash lies.",
+   "added": "2026-12-29"
   },
   {
    "id": "hazmap",

@@ -926,6 +926,20 @@
   },
   {
    "id": "lengai",
+   "name": "Ol Doinyo Lengai about 2000",
+   "country": "Tanzania",
+   "region": "eastafrica",
+   "type": "strombolian",
+   "form": "Stratovolcano",
+   "lava": "carbonatite",
+   "heightM": 2933,
+   "lat": -2.76,
+   "sea": false,
+   "super": false,
+   "km": 16.0
+  },
+  {
+   "id": "lengainow",
    "name": "Ol Doinyo Lengai",
    "country": "Tanzania",
    "region": "eastafrica",
