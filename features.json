@@ -268,6 +268,17 @@
    "added": "2026-12-09"
   },
   {
+   "id": "hornitos",
+   "section": "lava",
+   "title": "Hornitos",
+   "text": "Ol Doinyo Lengai's north crater as it was about the year 2000: a pale floor of old carbonatite flows and a cluster of steep hornitos up to 15 m high, hung with dribbled lava. Two are brimming: gas throws black clots a few metres up every few seconds, and shiny black lava runs down their sides and out over the white floor. The darkest cones are the youngest. After dark the running lava shows a dull red.",
+   "added": "2026-12-29",
+   "video": {
+    "file": "hornitos.mp4",
+    "length": "0:56"
+   }
+  },
+  {
    "id": "sulfur",
    "section": "lava",
    "title": "Sulfur fumarole field",
