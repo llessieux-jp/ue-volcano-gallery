@@ -336,6 +336,17 @@
    "added": "2026-12-01"
   },
   {
+   "id": "tokyo",
+   "section": "hazards",
+   "title": "Mount Fuji and Tokyo",
+   "text": "The eruption of December 1707, over the Tokyo of today. The wind carries the ash 100 km east, and the first of it falls on the city after 70 minutes. Railways turn red where trains must stop, motorways amber where cars crawl and purple where they are stuck, and airports close, all by the limits Japan's Cabinet Office uses. After four hours some 28 million people live under a millimetre of ash or more; after 12 days more than 8 cm lies on Tokyo.",
+   "added": "2026-12-30",
+   "video": {
+    "file": "fuji_tokyo.mp4",
+    "length": "0:48"
+   }
+  },
+  {
    "id": "satview",
    "section": "hazards",
    "title": "Any volcano from space",
