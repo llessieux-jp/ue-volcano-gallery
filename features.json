@@ -82,8 +82,8 @@
    "id": "submarine",
    "section": "eruptions",
    "title": "Submarine eruption",
-   "text": "Kick 'em Jenny, 185 m down: stained water drifting off the vent and a pumice raft; as the cone grows, the sea boils, then black Surtseyan jets break the surface.",
-   "added": "2026-12-05"
+   "text": "Kick 'em Jenny blows up through 200 m of sea. The water boils and turns brown, then milky green for kilometres downwind; black jets of wet ash shoot out of a column of steam and pumice drifts off in streaks. Underneath, a new cone fills the crater until it breaks the surface.",
+   "added": "2026-12-31"
   },
   {
    "id": "mud",
@@ -250,8 +250,8 @@
    "id": "pillows",
    "section": "lava",
    "title": "Pillow lava",
-   "text": "Rounded pillows budding on the sea floor at Kick 'em Jenny, seen through the green-blue murk under the sea.",
-   "added": "2026-12-12"
+   "text": "A flank vent of Kick 'em Jenny, 390 m down, in a submarine's lamps. The sea chills the lava's skin at once, so it advances in pillows a metre or two long that bud from one another and pile up into a growing heap. A few still crack open and glow.",
+   "added": "2026-12-31"
   },
   {
    "id": "nephelinite",
@@ -440,6 +440,17 @@
    "title": "St Helens before 1980",
    "text": "A second St Helens level with the pre-1980 cone put back, for the historic lateral-blast preset.",
    "added": "2026-12-11"
+  },
+  {
+   "id": "kejdive",
+   "section": "world",
+   "title": "A dive to Kick 'em Jenny",
+   "text": "Down with a robot submarine's lamps into the crater, 300 m wide with its floor 265 m under the sea: hot vents capped in white, spires of iron oxide, rusty mats of bacteria and streams of gas bubbles. Then the volcano erupts, seen from below and from the surface.",
+   "added": "2026-12-31",
+   "video": {
+    "file": "kickemjenny_dive.mp4",
+    "length": "0:55"
+   }
   }
  ]
 }
