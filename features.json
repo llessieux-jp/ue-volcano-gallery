@@ -347,6 +347,13 @@
    }
   },
   {
+   "id": "europesky",
+   "section": "hazards",
+   "title": "Europe shuts its sky",
+   "text": "The ash of Eyjafjallajökull over Europe in April 2010. Country after country turns red when it closed its airspace, at the recorded time, and amber where only part was shut. Airports close with them, and the box counts the flights of each real day: 5,100 instead of 22,000 on 17 April, some 100,000 cancelled in a week. The ash is drawn darker than it was, and its path is a sketch.",
+   "added": "2026-12-31"
+  },
+  {
    "id": "satview",
    "section": "hazards",
    "title": "Any volcano from space",
@@ -461,6 +468,17 @@
    "video": {
     "file": "nishinoshima.mp4",
     "length": "1:23"
+   }
+  },
+  {
+   "id": "iceeruption",
+   "section": "eruptions",
+   "title": "An eruption under a glacier: Eyjafjallajökull 2010",
+   "text": "On 14 April 2010 magma came up under about 200 m of ice in Iceland. The glacier sinks in rings of cracks, melts through, and a black column rises out of clean white snow. Meltwater races down under the glacier Gígjökull and bursts out as a flood that carries blocks of ice across the plain. Weeks later everything lies under black ash, with glowing lava thrown out at dusk. The date and the eruption's size on the VEI scale stay on screen.",
+   "added": "2026-12-31",
+   "video": {
+    "file": "eyjafjallajokull.mp4",
+    "length": "1:33"
    }
   }
  ]
