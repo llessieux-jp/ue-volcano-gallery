@@ -1219,6 +1219,34 @@
    "km": 16.0
   },
   {
+   "id": "nishinoshima2013",
+   "name": "Nishinoshima",
+   "country": "Japan",
+   "region": "japan",
+   "type": "submarine",
+   "form": "Submarine volcano",
+   "lava": "",
+   "heightM": 20,
+   "lat": 27.25,
+   "sea": true,
+   "super": false,
+   "km": 10.0
+  },
+  {
+   "id": "nishinoshima",
+   "name": "Nishinoshima",
+   "country": "Japan",
+   "region": "japan",
+   "type": "strombolian",
+   "form": "Submarine volcano",
+   "lava": "",
+   "heightM": 250,
+   "lat": 27.25,
+   "sea": true,
+   "super": false,
+   "km": 10.0
+  },
+  {
    "id": "nyiragongo",
    "name": "Nyiragongo",
    "country": "DR Congo",

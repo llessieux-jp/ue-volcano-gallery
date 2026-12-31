@@ -451,6 +451,17 @@
     "file": "kickemjenny_dive.mp4",
     "length": "0:55"
    }
+  },
+  {
+   "id": "nishinoshima",
+   "section": "eruptions",
+   "title": "The birth of an island: Nishinoshima",
+   "text": "In November 2013 the sea boiled beside a small island a thousand kilometres south of Tokyo. Within five weeks lava had joined a new islet to the old one, then buried it. Seven years pass in a few minutes, the date always on screen, and the coast grows as satellites and aircraft mapped it. It ends with the ash of 2020 and the island as it is today, in rust-orange and green water.",
+   "added": "2026-12-31",
+   "video": {
+    "file": "nishinoshima.mp4",
+    "length": "1:23"
+   }
   }
  ]
 }
