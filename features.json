@@ -480,6 +480,17 @@
     "file": "eyjafjallajokull.mp4",
     "length": "1:33"
    }
+  },
+  {
+   "id": "observatory",
+   "section": "eruptions",
+   "title": "You run the observatory",
+   "text": "A volcano wakes up, and you decide. What happens below is hidden: you only see what your instruments measure, and you have to choose which ones to pay for. Earthquakes, their depth, the swelling of the summit and the gas tell you whether magma is on its way, or whether it will stop, as it does in more than half of all cases. Set the alert level, close the crater, send people away in time, and let them go home before they lose patience. Then the eruption comes, or not, and the report shows what was really happening below.",
+   "added": "2027-01-01",
+   "video": {
+    "file": "observatory.mp4",
+    "length": "1:13"
+   }
   }
  ]
 }
