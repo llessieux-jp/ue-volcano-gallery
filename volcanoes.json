@@ -323,6 +323,20 @@
    "km": 36.0
   },
   {
+   "id": "erebus",
+   "name": "Erebus",
+   "country": "Antarctica",
+   "region": "iceland",
+   "type": "vulcanian",
+   "form": "Stratovolcano",
+   "lava": "phonolite",
+   "heightM": 3028,
+   "lat": -77.53,
+   "sea": false,
+   "super": false,
+   "km": 16.0
+  },
+  {
    "id": "ertaale",
    "name": "Erta Ale",
    "country": "Ethiopia",
@@ -459,6 +473,20 @@
    "heightM": 189,
    "lat": -37.85,
    "sea": false,
+   "super": false,
+   "km": 16.0
+  },
+  {
+   "id": "greatsitkin",
+   "name": "Great Sitkin",
+   "country": "United States",
+   "region": "cascades",
+   "type": "vulcanian",
+   "form": "Stratovolcano",
+   "lava": "andesite",
+   "heightM": 1726,
+   "lat": 52.08,
+   "sea": true,
    "super": false,
    "km": 16.0
   },
@@ -1401,6 +1429,20 @@
    "km": 16.0
   },
   {
+   "id": "purace",
+   "name": "Purace",
+   "country": "Colombia",
+   "region": "andes",
+   "type": "vulcanian",
+   "form": "Stratovolcano(es)",
+   "lava": "andesite",
+   "heightM": 4647,
+   "lat": 2.31,
+   "sea": false,
+   "super": false,
+   "km": 20.0
+  },
+  {
    "id": "qualibou",
    "name": "Qualibou and the Pitons",
    "country": "Saint Lucia",
@@ -1583,6 +1625,34 @@
    "km": 28.0
   },
   {
+   "id": "semeru",
+   "name": "Semeru",
+   "country": "Indonesia",
+   "region": "indonesia",
+   "type": "vulcanian",
+   "form": "Stratovolcano",
+   "lava": "andesite",
+   "heightM": 3669,
+   "lat": -8.11,
+   "sea": false,
+   "super": false,
+   "km": 16.0
+  },
+  {
+   "id": "sheveluch",
+   "name": "Sheveluch",
+   "country": "Russia",
+   "region": "cascades",
+   "type": "vulcanian",
+   "form": "Stratovolcano",
+   "lava": "andesite",
+   "heightM": 3296,
+   "lat": 56.65,
+   "sea": false,
+   "super": false,
+   "km": 16.0
+  },
+  {
    "id": "soufrierehills",
    "name": "Soufrière Hills",
    "country": "Montserrat",
@@ -1676,6 +1746,20 @@
    "lava": "andesite",
    "heightM": 793,
    "lat": 29.64,
+   "sea": true,
+   "super": false,
+   "km": 16.0
+  },
+  {
+   "id": "taal",
+   "name": "Taal",
+   "country": "Philippines",
+   "region": "indonesia",
+   "type": "plinian",
+   "form": "Caldera",
+   "lava": "andesite",
+   "heightM": 437,
+   "lat": 14.01,
    "sea": true,
    "super": false,
    "km": 16.0

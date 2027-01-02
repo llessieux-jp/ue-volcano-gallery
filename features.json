@@ -491,6 +491,24 @@
     "file": "observatory.mp4",
     "length": "1:13"
    }
+  },
+  {
+   "id": "eruptingnow",
+   "section": "world",
+   "title": "Erupting now",
+   "text": "The world map shows which volcanoes are erupting or on alert today, from the Smithsonian's Global Volcanism Program, the US Geological Survey and the Japan Meteorological Agency. Point at a glowing dot for its latest report and alert level, or type a name to find any of 1,200 volcanoes. One click opens the volcano at its own local time, with a mild eruption like the one reported.",
+   "added": "2027-01-02",
+   "video": {
+    "file": "erupting_now.mp4",
+    "length": "0:50"
+   }
+  },
+  {
+   "id": "addvolcano",
+   "section": "world",
+   "title": "Any volcano on Earth, built while you wait",
+   "text": "A volcano is missing? Click its dot on the world map and press \"Build this map\". The heights, the coast, the lakes, the villages and the satellite view are downloaded and turned into a new landscape in the background, in five to ten minutes, while you go on playing. This is Taal in the Philippines, an island volcano in a lake, made this way without touching anything by hand.",
+   "added": "2027-01-02"
   }
  ]
 }
